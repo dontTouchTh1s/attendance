@@ -17,5 +17,5 @@ Route::get('/', function () {
     return view('welcome');
 });
 Route::get('login', function (){
-    return response(phpinfo());
+    abort(401);
 })->name('login');
